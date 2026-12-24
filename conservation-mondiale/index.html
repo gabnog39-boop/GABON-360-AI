@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b2a"><title>Conservation mondiale — Gabriel Ngoua Obame</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#17251d;background:#f3f6f2}*{box-sizing:border-box}body{margin:0}.hero{background:linear-gradient(130deg,#123b2a,#236346);color:white;padding:28px 20px 34px}.wrap{max-width:1050px;margin:auto}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:11px;opacity:.8}.hero h1{font-size:clamp(27px,5vw,42px);margin:8px 0}.hero p{max-width:680px;line-height:1.55;color:#e0eee5}.pill{display:inline-block;border:1px solid #ffffff55;border-radius:30px;padding:6px 11px;font-size:12px;margin:4px 5px 0 0}.main{max-width:1050px;margin:22px auto;padding:0 16px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.btn,select,input{border:1px solid #d3ddd4;border-radius:10px;padding:11px 13px;font:inherit;background:white;color:#17251d}.btn{cursor:pointer;background:#1c5639;color:white;border:0;font-weight:650}.btn.secondary{background:white;color:#1c5639;border:1px solid #cbd9ce}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:white;border:1px solid #e0e8e1;border-radius:15px;padding:16px;box-shadow:0 2px 9px #183b2410}.card h3{margin:0 0 8px;font-size:16px}.muted{color:#627168;font-size:13px;line-height:1.5}.stats{font-size:25px;font-weight:750;color:#1c5639}.section{margin:24px 0}.section h2{font-size:20px}.feed{background:white;border:1px solid #e0e8e1;border-radius:14px;padding:16px;margin:10px 0}.feed h3{font-size:16px;margin:0 0 7px}.feed a{color:#155a3a;text-decoration:none;font-weight:650}.feed a:hover{text-decoration:underline}.tag{font-size:11px;background:#eaf3ec;color:#286044;border-radius:20px;padding:4px 8px}.status{font-size:13px;color:#627168;margin:8px 0}.foot{font-size:12px;color:#68766d;line-height:1.6;padding:22px 0}.links a{display:inline-block;margin:5px 12px 5px 0;color:#1c5639}.hidden{display:none}
+</style></head>
+<body>
+<header class="hero"><div class="wrap"><div class="eyebrow">Veille internationale · Gabon · Afrique centrale</div><h1>CONSERVATION MONDIALE</h1><p>Centre de veille de Gabriel Ngoua Obame : organisations, publications, adhésions, formations, conférences, appels à projets et financements pour la conservation.</p><span class="pill">Version gratuite</span><span class="pill">Validation humaine obligatoire</span><span class="pill">Mis à jour à la demande</span></div></header>
+<main class="main">
+<div class="grid">
+<div class="card"><div class="muted">Organisations suivies</div><div class="stats">5</div><div class="muted">UICN · WCPA · WCS · WWF · PNUE</div></div>
+<div class="card"><div class="muted">Thèmes de veille</div><div class="stats">6</div><div class="muted">Actualités, membres, formations, événements, projets, financements</div></div>
+<div class="card"><div class="muted">Mode de publication</div><div class="stats">0</div><div class="muted">Aucun envoi automatique. Brouillons à valider.</div></div>
+</div>
+<section class="section"><h2>Organisations et pages officielles</h2><div class="grid">
+<div class="card"><h3>UICN / IUCN</h3><p class="muted">Union internationale pour la conservation de la nature.</p><div class="links"><a target="_blank" href="https://www.iucn.org/">Site officiel ↗</a><a target="_blank" href="https://www.iucn.org/our-union/members">Adhésion ↗</a></div></div>
+<div class="card"><h3>WCPA</h3><p class="muted">Commission mondiale des aires protégées de l’UICN.</p><div class="links"><a target="_blank" href="https://www.iucn.org/our-union/commissions/world-commission-protected-areas">Commission ↗</a></div></div>
+<div class="card"><h3>WCS</h3><p class="muted">Wildlife Conservation Society.</p><div class="links"><a target="_blank" href="https://www.wcs.org/">Site officiel ↗</a><a target="_blank" href="https://www.wcs.org/about-us/careers">Opportunités ↗</a></div></div>
+<div class="card"><h3>WWF</h3><p class="muted">World Wide Fund for Nature.</p><div class="links"><a target="_blank" href="https://www.worldwildlife.org/">Site officiel ↗</a><a target="_blank" href="https://wwf.panda.org/discover/about_wwf/how_to_join/">Rejoindre WWF ↗</a></div></div>
+<div class="card"><h3>PNUE / UNEP</h3><p class="muted">Programme des Nations unies pour l’environnement.</p><div class="links"><a target="_blank" href="https://www.unep.org/">Site officiel ↗</a><a target="_blank" href="https://www.unep.org/work-with-us">Travailler avec le PNUE ↗</a></div></div>
+</div></section>
+<section class="section"><h2>Veille des publications</h2><p class="muted">Les résultats ci-dessous sont recherchés dans Google Actualités. Choisis un thème puis actualise. Les liens ouvrent les publications originales lorsqu'elles sont disponibles.</p>
+<div class="toolbar"><select id="topic"><option value="conservation biodiversité aires protégées">Conservation et biodiversité</option><option value="Gabon conservation parcs nationaux forêt">Gabon et parcs nationaux</option><option value="Afrique centrale conservation wildlife">Afrique centrale</option><option value="IUCN WCPA membership application">Adhésions et candidatures</option><option value="conservation grants funding calls Africa">Financements et appels à projets</option><option value="conservation training courses conference">Formations et conférences</option></select><button class="btn" id="refresh">Rechercher les actualités</button></div>
+<div id="status" class="status">Prêt. Appuie sur « Rechercher les actualités » pour lancer une recherche.</div><div id="results"></div>
+</section>
+<section class="section"><h2>Accès direct aux recherches</h2><div class="card"><p class="muted">Ces recherches publiques permettent de consulter les publications récentes des organisations sur plusieurs plateformes.</p><div class="links">
+<a target="_blank" href="https://www.google.com/search?q=site%3Alinkedin.com%2Fcompany%2Fiucn+conservation">UICN · LinkedIn ↗</a>
+<a target="_blank" href="https://www.google.com/search?q=IUCN+WCPA+Facebook">WCPA · Facebook ↗</a>
+<a target="_blank" href="https://www.google.com/search?q=WCS+conservation+Instagram">WCS · Instagram ↗</a>
+<a target="_blank" href="https://www.google.com/search?q=WWF+conservation+YouTube">WWF · YouTube ↗</a>
+<a target="_blank" href="https://www.google.com/search?q=UNEP+environment+X+Twitter">PNUE · X ↗</a>
+</div></div></section>
+<section class="section"><h2>Préparer une réponse ou une publication</h2><div class="card"><label for="source"><b>Lien ou contenu de la publication</b></label><textarea id="source" rows="4" style="width:100%;margin:9px 0;padding:12px;border:1px solid #d3ddd4;border-radius:10px;font:inherit" placeholder="Colle ici le lien ou le texte d'une publication..."></textarea><label for="goal"><b>Ce que tu souhaites préparer</b></label><select id="goal" style="width:100%;margin:9px 0"><option>Un commentaire professionnel</option><option>Une réponse pour manifester mon intérêt</option><option>Une publication LinkedIn</option><option>Une demande d'adhésion ou de renseignement</option><option>Un résumé en français</option></select><button class="btn" id="draft">Préparer avec ChatGPT</button><p class="muted">Le bouton ouvre ChatGPT avec ta demande. Vérifie toujours le texte avant de le publier ou de l'envoyer.</p></div></section>
+<div class="foot">Outil indépendant de veille. Il n'est pas affilié à l'UICN, WCPA, WCS, WWF ou au PNUE. Les contenus et conditions d'adhésion appartiennent à leurs organisations respectives. Aucune connexion à tes comptes sociaux n'est effectuée et aucun message n'est publié automatiquement.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+$('refresh').addEventListener('click',async()=>{
+ const q=$('topic').value;const s=$('status'),out=$('results');s.textContent='Recherche en cours…';out.innerHTML='';
+ const url='https://news.google.com/rss/search?q='+encodeURIComponent(q+' when:30d')+'&hl=fr&gl=GA&ceid=GA:fr';
+ try{
+  const proxy='https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(url);
+  const res=await fetch(proxy);if(!res.ok)throw new Error('Service de flux indisponible');const data=await res.json();
+  if(data.status!=='ok'||!data.items?.length)throw new Error('Aucun résultat retourné');
+  s.textContent=data.items.length+' résultats trouvés · '+new Date().toLocaleString('fr-FR');
+  data.items.slice(0,15).forEach(item=>{const el=document.createElement('article');el.className='feed';const h=document.createElement('h3'),a=document.createElement('a');a.href=item.link;a.target='_blank';a.rel='noopener';a.textContent=item.title;h.appendChild(a);const p=document.createElement('p');p.className='muted';p.textContent=(item.pubDate||'')+' · '+(item.author||'Source');el.append(h,p);out.appendChild(el)});
+ }catch(e){s.textContent='La recherche automatique n’a pas abouti : '+e.message+'. Tu peux utiliser les liens de recherche directe ci-dessus.';const a=document.createElement('a');a.href='https://news.google.com/search?q='+encodeURIComponent(q);a.target='_blank';a.textContent='Ouvrir la recherche Google Actualités ↗';out.appendChild(a)}
+});
+$('draft').addEventListener('click',()=>{const prompt='Je suis Gabriel Ngoua Obame, écogarde senior et chef d’équipe à l’ANPN au Gabon. À partir de cette publication, prépare : '+$('goal').value+'. Garde un ton professionnel, respectueux et crédible. Ne prétends pas représenter officiellement l’ANPN et ne publie rien. Contenu ou lien : '+$('source').value;window.open('https://chatgpt.com/?q='+encodeURIComponent(prompt),'_blank','noopener')});
+</script></body></html>
